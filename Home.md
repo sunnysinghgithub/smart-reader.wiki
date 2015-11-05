@@ -1,1 +1,1 @@
-Welcome to the smart-reader wiki!
+# What is smart-reader?
